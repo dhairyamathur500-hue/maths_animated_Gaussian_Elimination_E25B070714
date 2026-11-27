@@ -1,0 +1,28 @@
+1
+00:00:00,500 --> 00:00:05,000
+Let us verify and interpret our solution.
+
+2
+00:00:05,300 --> 00:00:11,500
+We substitute x = 1, y = 2, and z = 3 back into all three original equations.
+
+3
+00:00:11,800 --> 00:00:17,500
+Equation 1: (1) + (2) + (3) = 6. Verified!
+
+4
+00:00:17,800 --> 00:00:24,000
+Equation 2: 2(1) - (2) + (3) = 2 - 2 + 3 = 3. Verified!
+
+5
+00:00:24,300 --> 00:00:30,500
+Equation 3: (1) + 2(2) - (3) = 1 + 4 - 3 = 2. Verified!
+
+6
+00:00:30,800 --> 00:00:37,500
+Geometrically, (1, 2, 3) is the exact spatial intersection of all three planes.
+
+7
+00:00:37,800 --> 00:00:48,500
+Algebraic row reduction and spatial Euclidean geometry agree with complete precision.
+

@@ -1,0 +1,7 @@
+To summarize, remember three key takeaways:
+First: Gaussian elimination systematically transforms coupled linear systems into triangular form.
+Second: Elementary row operations are reversible and strictly preserve the solution set.
+Third: Back-substitution cleanly unwinds the system from bottom to top.
+This presentation was prepared for the College M3 Linear Algebra Internal Assessment.
+Key references include Gilbert Strang's Introduction to Linear Algebra, David C. Lay's Linear Algebra and Its Applications, and Sheldon Axler's Linear Algebra Done Right.
+Thank you for watching, and keep exploring the beauty of mathematics.

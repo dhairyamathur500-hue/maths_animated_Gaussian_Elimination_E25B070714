@@ -1,0 +1,8 @@
+Named after Carl Friedrich Gauss, Gaussian Elimination is the foundational algorithm for solving systems of linear equations.
+We streamline the system by converting it into an augmented matrix, separating the coefficient matrix A from the constant vector b.
+Our goal is to reach Row Echelon Form: an upper triangular structure with leading entries called pivots, and zeros everywhere below them.
+We achieve this using three reversible Elementary Row Operations:
+One: Swapping two rows.
+Two: Multiplying a row by a non-zero scalar.
+And Three: Adding a scalar multiple of one row to another.
+These operations preserve the exact solution set while exposing the solution with crystal clarity.

@@ -1,0 +1,6 @@
+file 'media/videos/Scene1_Hook/1080p30/Scene1Hook.mp4'
+file 'media/videos/Scene2_Intro/1080p30/Scene2Intro.mp4'
+file 'media/videos/Scene3_3D_Planes/1080p30/Scene3Planes.mp4'
+file 'media/videos/Scene4_Worked_Example/1080p30/Scene4WorkedExample.mp4'
+file 'media/videos/Scene5_Interpretation/1080p30/Scene5Interpretation.mp4'
+file 'media/videos/Scene6_Summary/1080p30/Scene6Summary.mp4'

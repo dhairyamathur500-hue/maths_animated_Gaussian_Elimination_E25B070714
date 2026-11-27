@@ -1,0 +1,88 @@
+1
+00:00:00,500 --> 00:00:05,000
+Now, let us solve our system step by step using Gaussian elimination.
+
+2
+00:00:05,300 --> 00:00:11,500
+Our initial augmented matrix contains rows [1 1 1 | 6], [2 -1 1 | 3], [1 2 -1 | 2].
+
+3
+00:00:11,800 --> 00:00:16,500
+Our first pivot is 1 in Row 1. We eliminate the entries below it.
+
+4
+00:00:16,800 --> 00:00:22,000
+Operation 1: Row 2 becomes Row 2 minus 2 times Row 1.
+
+5
+00:00:22,200 --> 00:00:26,500
+2 - 2(1) = 0,  -1 - 2(1) = -3,  1 - 2(1) = -1,  3 - 2(6) = -9.
+
+6
+00:00:26,800 --> 00:00:32,000
+Row 2 is now: [ 0  -3  -1 | -9 ].
+
+7
+00:00:32,300 --> 00:00:37,500
+Operation 2: Row 3 becomes Row 3 minus Row 1.
+
+8
+00:00:37,800 --> 00:00:42,500
+1 - 1 = 0,  2 - 1 = 1,  -1 - 1 = -2,  2 - 6 = -4.
+
+9
+00:00:42,800 --> 00:00:48,000
+Row 3 is now: [ 0   1  -2 | -4 ]. Column 1 is cleared!
+
+10
+00:00:48,300 --> 00:00:54,500
+Next, normalize the second pivot: Row 2 becomes -(1/3) times Row 2.
+
+11
+00:00:54,800 --> 00:01:00,500
+-3 scales to 1, -1 scales to 1/3, and -9 scales to 3.
+
+12
+00:01:00,800 --> 00:01:05,500
+Row 2 is now: [ 0   1  1/3 | 3 ].
+
+13
+00:01:05,800 --> 00:01:11,500
+Next, eliminate entry below Pivot 2: Row 3 becomes Row 3 minus Row 2.
+
+14
+00:01:11,800 --> 00:01:17,500
+1 - 1 = 0,  -2 - 1/3 = -7/3,  and -4 - 3 = -7.
+
+15
+00:01:17,800 --> 00:01:23,500
+Now scale Row 3: R3 becomes -(3/7) times R3.
+
+16
+00:01:23,800 --> 00:01:29,500
+-7/3 times -(3/7) = 1, and -7 times -(3/7) = 3.
+
+17
+00:01:29,800 --> 00:01:34,500
+We have achieved Row Echelon Form!
+
+18
+00:01:35,000 --> 00:01:39,000
+Now we perform back-substitution.
+
+19
+00:01:39,200 --> 00:01:43,000
+From Row 3: z = 3.
+
+20
+00:01:43,200 --> 00:01:48,500
+In Row 2: y + (1/3)(3) = 3  =>  y + 1 = 3  =>  y = 2.
+
+21
+00:01:48,800 --> 00:01:54,500
+In Row 1: x + 2 + 3 = 6  =>  x + 5 = 6  =>  x = 1.
+
+22
+00:01:54,800 --> 00:02:00,500
+Our complete unique solution is: x = 1, y = 2, z = 3.
+

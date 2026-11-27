@@ -1,0 +1,9 @@
+# This file records the segment order used by Manim.
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene3_3D_Planes/1080p60/partial_movie_files/Scene3Planes/d816c9c801bae972f9195d7c32364f4d9668ec22c9e843e62d47c9915f0effaa.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene3_3D_Planes/1080p60/partial_movie_files/Scene3Planes/0799db8f4648dde7ddf367276ea59a293ce510793e69ff5c28fa199c410e6fc8.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene3_3D_Planes/1080p60/partial_movie_files/Scene3Planes/6dbb86fb12725b75700c387832eabc3a88098fac7b34375639fbd0b369d65ac9.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene3_3D_Planes/1080p60/partial_movie_files/Scene3Planes/36e503dcbd2b6cd741fa2123c2b95efd896bc077aefb450a686ed84471ac49c6.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene3_3D_Planes/1080p60/partial_movie_files/Scene3Planes/c6ddaabd8a685c46525780ecefc9bab71658028e7683d603837e64a09a999c52.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene3_3D_Planes/1080p60/partial_movie_files/Scene3Planes/13bfe1d8dad7f0e09984d6a2e2024aa6e609409560ac6a2bc52c90f76926adb7.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene3_3D_Planes/1080p60/partial_movie_files/Scene3Planes/6f98c1692d5dec0b97e6e60fdfb9da318f63b760dd37888170fb771ef0fd0a40.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene3_3D_Planes/1080p60/partial_movie_files/Scene3Planes/b93e466d4225f3e7bd8fd3c8362661ef62f44c719daac003001f398713a9e19b.mp4'

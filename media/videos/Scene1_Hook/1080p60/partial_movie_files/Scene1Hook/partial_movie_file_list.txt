@@ -1,0 +1,11 @@
+# This file records the segment order used by Manim.
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene1_Hook/1080p60/partial_movie_files/Scene1Hook/bf00f772d0d408a223f0c0e50ffc677782827177e310b0e52dc8e878841aee31.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene1_Hook/1080p60/partial_movie_files/Scene1Hook/78cd5d2b50ce7670e0e5e57337e2c72c758cb2f9891eaf71dba820b5e41283ed.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene1_Hook/1080p60/partial_movie_files/Scene1Hook/eceededae2f288f1ba42f2a2ab43448044c32902984d8d7eaf3f34c67dd38bf9.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene1_Hook/1080p60/partial_movie_files/Scene1Hook/f3a3ff4f7214a58cf00bf2ef65f2c26c1ec0ee3bd05808a5e8d230610bc4933e.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene1_Hook/1080p60/partial_movie_files/Scene1Hook/e16fa23bc0027c62d30a2ccee18a601d5f8ae72810fee2ab9a679c17ebc10add.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene1_Hook/1080p60/partial_movie_files/Scene1Hook/09a415317efdb2d0ac14cb37166da79ce6048ba2911342896e27ed52a363c5bb.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene1_Hook/1080p60/partial_movie_files/Scene1Hook/59e3ce75a0635f4d5c61497303db5de6a7ae1a026a00eb444387b23ff12b4250.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene1_Hook/1080p60/partial_movie_files/Scene1Hook/0e8cb7a463af428e0b7ceda02c84d080ce6b8c60b9cfab0079a860aa7a16a33b.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene1_Hook/1080p60/partial_movie_files/Scene1Hook/2cee2c83f147a9df23c79d94fc225ed955a2c1914aa31ad2b05b4cfd427f8015.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene1_Hook/1080p60/partial_movie_files/Scene1Hook/43e09059dfa8cd0bca2d0c92eb758c99e05117489fd4f457734d12037b5f82ce.mp4'

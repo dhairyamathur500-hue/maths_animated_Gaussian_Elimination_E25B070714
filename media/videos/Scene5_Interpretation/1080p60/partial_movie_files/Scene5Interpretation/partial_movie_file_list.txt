@@ -1,0 +1,8 @@
+# This file records the segment order used by Manim.
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene5_Interpretation/1080p60/partial_movie_files/Scene5Interpretation/d5a9e882ec766238c879e8ed9ba068325a4b66559829813f7162bac7363f5c1f.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene5_Interpretation/1080p60/partial_movie_files/Scene5Interpretation/8427146a1cd6e777ecb22e26f70ff33b7c337a2319139561b480b9d41600ef0b.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene5_Interpretation/1080p60/partial_movie_files/Scene5Interpretation/b1178bdd12cf35f7531c67f3fa32ead5d7cf8d6cf63aa50b8de4468a5c16d9b7.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene5_Interpretation/1080p60/partial_movie_files/Scene5Interpretation/4184fb82d3da59c508dcb71b456242544963e9c7f6c38fbe6fe52b67eca13fa5.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene5_Interpretation/1080p60/partial_movie_files/Scene5Interpretation/23a2d1a1c839a38dde78cbd400c0d8de1f5309873f0083c0a8311ad16ab5a1be.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene5_Interpretation/1080p60/partial_movie_files/Scene5Interpretation/fb3af8ba5d2cb454d55c9ee0a0dd6671c1a4d8fdc099d1e034898ddacbbf9951.mp4'
+file 'file:/Users/dhairyamathur/Desktop/animate 2/media/videos/Scene5_Interpretation/1080p60/partial_movie_files/Scene5Interpretation/e53fda091042a951ae7b62374cab5218824b1d9f430a142f35656435ca8d5c13.mp4'

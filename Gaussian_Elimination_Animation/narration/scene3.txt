@@ -1,0 +1,7 @@
+Let us visualize the geometry in three dimensions.
+In R3, each linear equation defines a flat two-dimensional plane.
+A single equation gives an infinite plane.
+Two non-parallel equations intersect along a continuous line of shared solutions.
+When we introduce our third plane, it slices across that line at exactly one unique point in space.
+This intersection point, with coordinates x, y, and z, is the simultaneous solution to all three equations.
+Row operations preserve this intersection, rotating the planes into an upper triangular system while keeping the intersection point completely unchanged.

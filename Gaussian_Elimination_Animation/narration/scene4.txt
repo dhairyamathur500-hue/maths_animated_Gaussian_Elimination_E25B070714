@@ -1,0 +1,36 @@
+Now, let us solve our system step by step using Gaussian elimination.
+Our augmented matrix has rows:
+Row 1: 1, 1, 1, augmented with 6.
+Row 2: 2, negative 1, 1, augmented with 3.
+Row 3: 1, 2, negative 1, augmented with 2.
+Our first pivot is 1 in Row 1. We eliminate the entries below it.
+Operation 1: Row 2 becomes Row 2 minus 2 times Row 1.
+Calculating each entry:
+2 minus 2 times 1 is 0.
+Negative 1 minus 2 times 1 is negative 3.
+1 minus 2 times 1 is negative 1.
+And 3 minus 2 times 6 is negative 9.
+Row 2 is now: 0, negative 3, negative 1, bar negative 9.
+Operation 2: Row 3 becomes Row 3 minus Row 1.
+1 minus 1 is 0.
+2 minus 1 is 1.
+Negative 1 minus 1 is negative 2.
+And 2 minus 6 is negative 4.
+Row 3 is now: 0, 1, negative 2, bar negative 4.
+Next, we normalize the second pivot: Row 2 becomes negative one-third times Row 2.
+This scales negative 3 to 1, negative 1 to one-third, and negative 9 to 3.
+Row 2 is now: 0, 1, one-third, bar 3.
+Next, eliminate entry two in Row 3: Row 3 becomes Row 3 minus Row 2.
+1 minus 1 is 0.
+Negative 2 minus one-third is negative 7 over 3.
+And negative 4 minus 3 is negative 7.
+Row 3 is: 0, 0, negative 7 over 3, bar negative 7.
+To make the third pivot 1, we multiply Row 3 by negative 3 over 7:
+Row 3 becomes negative 3 over 7 times Row 3.
+This yields 0, 0, 1, bar 3.
+We have achieved Row Echelon Form!
+Now we perform back-substitution:
+From Row 3, we immediately obtain z equals 3.
+In Row 2: y plus one-third of 3 equals 3, giving y plus 1 equals 3, so y equals 2.
+In Row 1: x plus 2 plus 3 equals 6, giving x plus 5 equals 6, so x equals 1.
+Our solution is x equals 1, y equals 2, and z equals 3.

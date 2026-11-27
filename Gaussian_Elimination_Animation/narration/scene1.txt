@@ -1,0 +1,9 @@
+Welcome to Linear Algebra. Imagine an automated robotics cell balancing three production variables: component milling time x, robotic assembly y, and inspection z.
+Sensor constraints give us three coupled linear equations:
+x plus y plus z equals 6,
+2x minus y plus z equals 3,
+and x plus 2y minus z equals 2.
+All three equations must be satisfied simultaneously.
+With two variables, substitution is manageable. But with three, four, or dozens of coupled variables, basic substitution collapses into an unmanageable tangle.
+How do engineers solve such systems systematically?
+The answer is Gaussian Elimination.
